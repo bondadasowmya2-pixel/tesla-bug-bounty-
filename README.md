@@ -1,1 +1,1 @@
-# tesla-bug-bounty-
+# tesla-bug-bounty
